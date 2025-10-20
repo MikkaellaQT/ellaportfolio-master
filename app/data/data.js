@@ -26,7 +26,8 @@ export const companies = [
     endDate: 'Present'
   },
   {
-    id: 5,
+    id: 5
+    ,
     institution: 'myway',
     logo: '/images/projects/myway.png',
     degree: 'Web Developer - Student',
